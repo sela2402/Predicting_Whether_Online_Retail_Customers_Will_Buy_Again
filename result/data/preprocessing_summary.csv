@@ -1,0 +1,8 @@
+Metric,Before,After
+Rows,541909,392692
+Columns,8,9
+Duplicate rows,5268,10
+Missing CustomerID,135080,0
+Negative or zero quantity,10624,0
+Negative or zero UnitPrice,2517,0
+Cancellation invoice rows,9288,0
